@@ -1,0 +1,2 @@
+export { BestSellingSection } from './BestSellingSection';
+

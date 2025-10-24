@@ -1,0 +1,466 @@
+{
+  "nav": {
+    "catalog": "Catalog",
+    "shop": "Shop",
+    "categories": "Categories",
+    "brands": "Brands",
+    "company": "Company",
+    "about": "About Us",
+    "contact": "Contact",
+    "blog": "Blog",
+    "support": "Support",
+    "faq": "FAQ",
+    "delivery": "Delivery",
+    "payment": "Payment",
+    "profile": "Profile",
+    "myOrders": "My Orders",
+    "adminPanel": "Admin Panel",
+    "logout": "Logout",
+    "cart": "Cart"
+  },
+  "pages": {
+    "home": "Home",
+    "shop": "Shop",
+    "categories": "Categories",
+    "brands": "Brands",
+    "about": "About Us",
+    "contact": "Contact",
+    "blog": "Blog",
+    "faq": "FAQ",
+    "delivery": "Delivery",
+    "payment": "Payment",
+    "profile": "Profile",
+    "orders": "My Orders",
+    "admin": "Admin Panel",
+    "login": "Login",
+    "cart": "Cart",
+    "product": "Product",
+    "checkout": "Checkout"
+  },
+  "footer": {
+    "copyright": "© 2024 Best Seller Watch. All rights reserved.",
+    "followUs": "Follow Us"
+  },
+  "theme": {
+    "toggle": "Toggle theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "home": {
+    "newArrivals": {
+      "badge": "Season's New",
+      "title": "New Arrivals",
+      "subtitle": "Discover the latest additions to our collection. Fresh styles and trends just for you."
+    }
+  },
+  "categories": {
+    "pageTitle": "Watch Categories",
+    "pageSubtitle": "Discover your perfect timepiece from our carefully curated collection. From classic masterpieces to modern innovations.",
+    "badge": {
+      "trending": "Trending",
+      "newArrival": "New Arrival",
+      "popular": "Popular",
+      "exclusive": "Exclusive"
+    },
+    "items": {
+      "luxury": {
+        "name": "Luxury Collection",
+        "description": "Exclusive premium timepieces"
+      },
+      "digital": {
+        "name": "Digital Watches",
+        "description": "Modern technology on your wrist"
+      },
+      "limited": {
+        "name": "Limited Edition",
+        "description": "Unique limited-run models"
+      },
+      "classic": {
+        "name": "Classic Collection",
+        "description": "Timeless elegance and style"
+      },
+      "sport": {
+        "name": "Sport Series",
+        "description": "For an active lifestyle"
+      },
+      "smart": {
+        "name": "Smart Watches",
+        "description": "Technology of the future today"
+      }
+    }
+  },
+  "about": {
+    "successStory": {
+      "badge": "ABOUT US",
+      "title": "The Adventure of Our Success",
+      "description": "Our achievement story stands as a powerful testament to teamwork and perseverance. United, we have faced challenges, celebrated victories, and woven a narrative of growth and success.",
+      "button": "Read More",
+      "stats": {
+        "years": {
+          "value": "33+ years",
+          "label": "Influencing Digital Landscapes Together"
+        },
+        "projects": {
+          "value": "125+ projects",
+          "label": "Excellence Achieved Through Success"
+        },
+        "reviews": {
+          "value": "96% Reviews",
+          "label": "Mirrors our Focus on Client Satisfaction"
+        },
+        "awards": {
+          "value": "15+ Awards",
+          "label": "Our Dedication to Innovation Wins"
+        }
+      }
+    },
+    "whyChooseUs": {
+      "title": "Why Choose Us",
+      "description": "We deliver premium digital solutions backed by 24/7 expert support and continuous innovation. Our commitment to excellence ensures your success with every interaction and implementation.",
+      "features": {
+        "quality": {
+          "title": "Premium Quality Materials",
+          "description": "Our products are crafted with premium, durable materials that ensure longevity and style. Each item undergoes rigorous quality checks to meet our high standards. Experience the difference that quality makes in every detail."
+        },
+        "shipping": {
+          "title": "Fast & Reliable Shipping",
+          "description": "We understand the excitement of receiving your order. That's why we prioritize fast processing and shipping. Most orders are processed within 24 hours and delivered to your doorstep in record time."
+        },
+        "support": {
+          "title": "Dedicated Setup Support",
+          "description": "Get expert assistance with setting up your digital products. Our support team is available to guide you through the process, answer your questions, and ensure everything works perfectly from the start."
+        },
+        "warranty": {
+          "title": "24-Month Comprehensive Warranty",
+          "description": "We stand behind our products with a comprehensive 2-year warranty that covers any manufacturing defects or issues. Our commitment to quality means you can trust in the longevity and reliability of your purchase."
+        }
+      }
+    },
+    "values": {
+      "badge": "OUR VALUES",
+      "title": "What Drives Us",
+      "description": "At the heart of our business are the values that define every decision we make and every interaction with our customers.",
+      "items": {
+        "precision": {
+          "title": "Precision",
+          "description": "We strive for perfection in every detail, ensuring Swiss precision in every timepiece mechanism."
+        },
+        "passion": {
+          "title": "Passion",
+          "description": "Our love for horology is reflected in every piece we offer to our customers."
+        },
+        "excellence": {
+          "title": "Excellence",
+          "description": "We never compromise on quality, selecting only the finest brands and models for our collection."
+        },
+        "customer": {
+          "title": "Customer Focus",
+          "description": "Your satisfaction is our priority. We're always ready to help and support you at every stage."
+        },
+        "heritage": {
+          "title": "Heritage",
+          "description": "We honor the traditions of watchmaking craftsmanship, preserving and passing on generational knowledge."
+        },
+        "innovation": {
+          "title": "Innovation",
+          "description": "We constantly evolve, introducing the latest technologies and trends to the world of watches."
+        }
+      },
+      "cta": {
+        "text": "Ready to find your perfect timepiece?",
+        "shopButton": "Go to Shop",
+        "contactButton": "Contact Us"
+      }
+    },
+    "testimonials": {
+      "title": "What Our Clients Say",
+      "description": "Discover how we've helped our clients achieve their goals through personalized service and expert guidance.",
+      "items": {
+        "sarah": {
+          "name": "Sarah Anderson",
+          "company": "Tech Innovators Inc.",
+          "text": "The attention to detail and personalized service exceeded all my expectations. They turned my dream of homeownership into a beautiful reality."
+        },
+        "michael": {
+          "name": "Michael Chen",
+          "company": "Investment Partners LLC",
+          "text": "Their market insights and strategic approach helped me build an impressive real estate portfolio. Truly exceptional service!"
+        },
+        "emma": {
+          "name": "Emma Thompson",
+          "company": "Creative Studios Co.",
+          "text": "The innovative marketing strategy they employed resulted in multiple offers above asking price. Simply outstanding!"
+        },
+        "david": {
+          "name": "David Rodriguez",
+          "company": "Urban Spaces Ltd.",
+          "text": "Their expertise in commercial real estate is unmatched. They helped us secure prime locations for our expansion."
+        },
+        "sophie": {
+          "name": "Sophie Laurent",
+          "company": "Global Investments Co.",
+          "text": "Managing international property investments has never been easier. Their global market knowledge is invaluable."
+        }
+      },
+      "cta": {
+        "text": "Join our satisfied clients",
+        "shopButton": "Start Shopping",
+        "contactButton": "Contact Us"
+      }
+    }
+  },
+  "brands": {
+    "pageTitle": "Premium Watch Brands",
+    "pageSubtitle": "Explore our exclusive brands, each representing the pinnacle of craftsmanship and innovation in watchmaking.",
+    "rolex": {
+      "badge": "Featured Collection",
+      "count": "156 Exclusive Pieces",
+      "title": "Rolex Collection",
+      "subtitle": "Timeless Elegance, Modern Innovation",
+      "description": "Discover our curated selection of classic timepieces that blend traditional craftsmanship with contemporary design. Each watch tells a story of heritage and innovation.",
+      "quote": "Our Rolex Collection represents the pinnacle of watchmaking tradition, reimagined for the modern connoisseur.",
+      "author": "James Anderson",
+      "authorTitle": "Master Watchmaker",
+      "highlightsTitle": "Collection Highlights",
+      "highlights": {
+        "movement": "Hand-finished movements",
+        "complications": "Exclusive complications",
+        "edition": "Limited edition pieces",
+        "techniques": "Traditional techniques"
+      },
+      "button": "Explore the Rolex"
+    },
+    "omega": {
+      "count": "89 Exclusive Pieces",
+      "title": "Omega Series",
+      "subtitle": "The Future of Time",
+      "description": "Bold designs meet cutting-edge technology in our Omega Series. These watches push the boundaries of modern horology while maintaining exceptional quality and style.",
+      "highlightsTitle": "Collection Highlights",
+      "highlights": {
+        "materials": "Innovative materials",
+        "aesthetics": "Modern aesthetics",
+        "features": "Smart features",
+        "excellence": "Technical excellence"
+      },
+      "button": "Discover Modern Time"
+    },
+    "casio": {
+      "count": "124 Exclusive Pieces",
+      "title": "Casio Innovation",
+      "subtitle": "Technology for Active Lifestyles",
+      "description": "Meet the legendary Casio brand, known for its innovations and reliability. From classic digital watches to modern G-Shock models.",
+      "highlightsTitle": "Collection Highlights",
+      "highlights": {
+        "durability": "Unmatched durability",
+        "technology": "Advanced technology",
+        "variety": "Wide selection",
+        "value": "Excellent value"
+      },
+      "button": "Discover Casio"
+    },
+    "tissot": {
+      "count": "95 Exclusive Pieces",
+      "title": "Tissot Elegance",
+      "subtitle": "Swiss Precision",
+      "description": "Swiss quality and elegant design come together in the Tissot collection. Each watch is a perfect balance of tradition and innovation.",
+      "highlightsTitle": "Collection Highlights",
+      "highlights": {
+        "precision": "Swiss precision",
+        "design": "Elegant design",
+        "heritage": "Rich heritage",
+        "innovation": "Constant innovation"
+      },
+      "button": "Explore Tissot"
+    }
+  },
+  "delivery": {
+    "pageTitle": "Delivery Information",
+    "pageSubtitle": "Fast and reliable delivery of your luxury timepieces, tracked every step of the way.",
+    "methods": {
+      "title": "Delivery Methods",
+      "description": "We offer multiple delivery options to ensure your watch arrives safely and on time.",
+      "standard": {
+        "title": "Standard Delivery",
+        "time": "5-7 Business Days",
+        "description": "Reliable delivery with full tracking. Perfect for non-urgent orders."
+      },
+      "express": {
+        "title": "Express Delivery",
+        "time": "2-3 Business Days",
+        "description": "Fast tracked delivery for when you need your timepiece quickly."
+      },
+      "premium": {
+        "title": "Premium Delivery",
+        "time": "Next Day",
+        "description": "White-glove service with signature required. Available for high-value items."
+      },
+      "international": {
+        "title": "International Shipping",
+        "time": "7-14 Business Days",
+        "description": "Worldwide delivery with customs support and full insurance."
+      }
+    },
+    "zones": {
+      "title": "Delivery Zones",
+      "description": "We deliver to locations worldwide. Delivery times may vary by region.",
+      "domestic": {
+        "title": "Domestic (USA)",
+        "description": "Free standard shipping on orders over $500. Express delivery available."
+      },
+      "europe": {
+        "title": "Europe",
+        "description": "Delivery across all EU countries. Customs handled for you."
+      },
+      "asia": {
+        "title": "Asia Pacific",
+        "description": "Fast shipping to major cities. DHL Express partnership."
+      },
+      "worldwide": {
+        "title": "Rest of World",
+        "description": "Global coverage with trusted courier partners."
+      }
+    },
+    "tracking": {
+      "title": "Order Tracking",
+      "description": "Track your luxury timepiece every step of the way from our warehouse to your door.",
+      "badge": "24/7 Tracking"
+    },
+    "faq": {
+      "title": "Delivery FAQ",
+      "q1": {
+        "question": "How can I track my order?",
+        "answer": "Once your order ships, you'll receive a tracking number via email. Use it to monitor your delivery in real-time."
+      },
+      "q2": {
+        "question": "Is insurance included?",
+        "answer": "Yes, all shipments are fully insured against loss or damage during transit."
+      },
+      "q3": {
+        "question": "Can I change my delivery address?",
+        "answer": "Contact us within 2 hours of placing your order, and we'll update the delivery address if the order hasn't shipped."
+      },
+      "q4": {
+        "question": "What if I'm not home for delivery?",
+        "answer": "Our couriers will leave a notification. You can reschedule delivery or collect from a nearby depot."
+      }
+    }
+  },
+  "cart": {
+    "title": "Shopping Cart",
+    "freeGiftWrapping": "Free gift wrapping activated!",
+    "subtotal": "Subtotal",
+    "tax": "Tax",
+    "shipping": "Shipping",
+    "total": "Total",
+    "free": "Free",
+    "expressCheckout": "Express checkout",
+    "express": "Express",
+    "viewCartCheckout": "View Cart & Checkout",
+    "estimatedDelivery": "Estimated delivery: 2-3 business days",
+    "secureCheckout": "Secure checkout • SSL encrypted",
+    "recentlyViewed": "Recently viewed",
+    "addToCart": "Add to cart",
+    "emptyCart": "Your cart is empty",
+    "continueShopping": "Continue Shopping"
+  },
+  "payment": {
+    "pageTitle": "Payment Methods",
+    "pageSubtitle": "Secure and convenient payment options for your peace of mind.",
+    "methods": {
+      "title": "Accepted Payment Methods",
+      "description": "We accept all major payment methods with bank-level security encryption.",
+      "cards": {
+        "title": "Credit & Debit Cards",
+        "description": "Visa, Mastercard, American Express, and Discover accepted."
+      },
+      "paypal": {
+        "title": "PayPal",
+        "description": "Fast and secure checkout with PayPal buyer protection."
+      },
+      "crypto": {
+        "title": "Cryptocurrency",
+        "description": "Bitcoin, Ethereum, and other major cryptocurrencies accepted."
+      },
+      "financing": {
+        "title": "Financing Options",
+        "description": "Interest-free installment plans available for purchases over $2,000."
+      }
+    },
+    "security": {
+      "title": "Payment Security",
+      "description": "Your security is our priority. Every transaction is protected with industry-leading encryption.",
+      "badge": "SSL Encrypted",
+      "features": {
+        "encryption": {
+          "title": "256-bit SSL Encryption",
+          "description": "Bank-level security protects your payment information at all times."
+        },
+        "pci": {
+          "title": "PCI DSS Compliant",
+          "description": "We meet the highest standards for payment card security."
+        },
+        "fraud": {
+          "title": "Fraud Protection",
+          "description": "Advanced fraud detection monitors every transaction for your safety."
+        },
+        "verified": {
+          "title": "Verified by Visa & Mastercard SecureCode",
+          "description": "Additional authentication layer for card transactions."
+        }
+      }
+    },
+    "process": {
+      "title": "How Payment Works",
+      "description": "Simple, secure checkout in just a few steps.",
+      "step1": {
+        "title": "Add to Cart",
+        "description": "Select your perfect timepiece and add it to your shopping cart."
+      },
+      "step2": {
+        "title": "Checkout",
+        "description": "Enter your shipping information and select your preferred delivery method."
+      },
+      "step3": {
+        "title": "Pay Securely",
+        "description": "Choose your payment method and complete the secure transaction."
+      },
+      "step4": {
+        "title": "Confirmation",
+        "description": "Receive instant confirmation and tracking information via email."
+      }
+    },
+    "guarantee": {
+      "title": "Money-Back Guarantee",
+      "description": "Not satisfied? Return your watch within 30 days for a full refund, no questions asked.",
+      "badge": "30-Day Returns"
+    }
+  },
+  "checkout": {
+    "pageTitle": "Checkout",
+    "shoppingCart": "Shopping Cart",
+    "paymentInfo": "Payment Info",
+    "product": "Product",
+    "quantity": "Quantity",
+    "price": "Price",
+    "couponCode": "Coupon Code",
+    "couponPlaceholder": "Enter code to get discount instantly",
+    "applyCoupon": "Apply",
+    "subtotal": "Subtotal",
+    "shippingCost": "Shipping Cost",
+    "discount": "Discount",
+    "totalPayable": "Total Payable",
+    "paymentMethods": {
+      "creditCard": "Credit card",
+      "paypal": "Paypal",
+      "cashOnDelivery": "Cash on delivery"
+    },
+    "nameOnCard": "Name on Card",
+    "cardNumber": "Card Number",
+    "expirationDate": "Expiration Date",
+    "cvv": "CVV",
+    "placeOrder": "Place Order",
+    "processing": "Processing..."
+  }
+}
+

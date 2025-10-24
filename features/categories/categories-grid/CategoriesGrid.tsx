@@ -1,0 +1,18 @@
+"use client";
+
+import { CategoryCard, CategoryCardProps } from "../category-card";
+
+interface CategoriesGridProps {
+  categories: CategoryCardProps[];
+}
+
+export function CategoriesGrid({ categories }: CategoriesGridProps) {
+  return (
+    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8">
+      {categories.map((category) => (
+        <CategoryCard key={category.id} {...category} />
+      ))}
+    </div>
+  );
+}
+
