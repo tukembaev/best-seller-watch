@@ -1,0 +1,60 @@
+/**
+ * Beige Accent Color System
+ * 
+ * This file defines the beige accent palette for subtle visual enhancements.
+ * These colors are designed to add warmth and sophistication without overwhelming
+ * the main design.
+ * 
+ * Usage Guidelines:
+ * - Use for accent elements only (buttons, borders, badges, etc.)
+ * - Do NOT use for large backgrounds or layout sections
+ * - Maintain good contrast ratios for accessibility
+ * 
+ * Color Scale (HSL format):
+ * - Light Beige: Subtle accents, hover states, soft borders
+ * - Medium Beige: Primary accent color for buttons and badges  
+ * - Rich Beige: Emphasis elements, active states, price tags
+ * - Deep Beige: Strong accents, focus rings, decorative elements
+ * - Contrast: High-contrast text on beige backgrounds
+ */
+
+:root {
+  /* Beige Accent Palette - Light Mode */
+  --beige-50: 35 40% 95%;        /* Lightest - soft borders, subtle backgrounds */
+  --beige-100: 35 35% 88%;       /* Light - hover states, card accents */
+  --beige-200: 35 30% 75%;       /* Medium-light - secondary elements */
+  --beige-300: 35 28% 65%;       /* Medium - decorative accents */
+  --beige-400: 35 25% 55%;       /* Medium-rich - active borders */
+  --beige-500: 35 30% 45%;       /* Rich - primary beige accent */
+  --beige-600: 35 35% 38%;       /* Deep - emphasis elements */
+  --beige-700: 35 40% 28%;       /* Deeper - strong accents */
+  --beige-contrast: 0 0% 100%;   /* White text on beige */
+  
+  /* Semantic Beige Tokens */
+  --accent-beige: var(--beige-500);
+  --accent-beige-light: var(--beige-100);
+  --accent-beige-hover: var(--beige-600);
+  --accent-beige-border: var(--beige-200);
+  --accent-beige-subtle: var(--beige-50);
+}
+
+.dark {
+  /* Beige Accent Palette - Dark Mode */
+  --beige-50: 35 20% 20%;        /* Darkest in dark mode */
+  --beige-100: 35 22% 25%;       /* Dark */
+  --beige-200: 35 24% 32%;       /* Medium-dark */
+  --beige-300: 35 26% 40%;       /* Medium */
+  --beige-400: 35 28% 50%;       /* Medium-light */
+  --beige-500: 35 30% 60%;       /* Light - primary accent */
+  --beige-600: 35 32% 70%;       /* Lighter */
+  --beige-700: 35 35% 80%;       /* Lightest */
+  --beige-contrast: 35 40% 10%;  /* Dark text on beige */
+  
+  /* Semantic Beige Tokens - adjusted for dark mode */
+  --accent-beige: var(--beige-500);
+  --accent-beige-light: var(--beige-100);
+  --accent-beige-hover: var(--beige-600);
+  --accent-beige-border: var(--beige-300);
+  --accent-beige-subtle: var(--beige-50);
+}
+

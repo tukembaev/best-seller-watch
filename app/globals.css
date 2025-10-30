@@ -2,6 +2,9 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Import Beige Accent System */
+@import '../styles/beige-accents.css';
+
 @layer base {
   :root {
     --background: 0 0% 100%;

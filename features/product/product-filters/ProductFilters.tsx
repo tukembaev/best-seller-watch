@@ -101,13 +101,13 @@ export function ProductFilters({ filters, onFilterChange, className }: ProductFi
     (filters.search ? 1 : 0);
 
   return (
-    <div className={cn('rounded-lg border bg-card p-6 shadow-sm', className)}>
+    <div className={cn('rounded-lg border-2 border-beige-border bg-card p-6 shadow-sm', className)}>
       {/* Header */}
       <div className="flex items-center justify-between mb-6">
         <div className="flex items-center gap-2">
           <h2 className="text-lg font-bold">Filters</h2>
           {activeFiltersCount > 0 && (
-            <Badge variant="secondary" className="rounded-full">
+            <Badge variant="beige" className="rounded-full">
               {activeFiltersCount}
             </Badge>
           )}
@@ -117,7 +117,7 @@ export function ProductFilters({ filters, onFilterChange, className }: ProductFi
             variant="ghost"
             size="sm"
             onClick={clearAllFilters}
-            className="text-primary hover:text-primary/80"
+            className="text-beige-600 hover:text-beige-700"
           >
             Clear All
           </Button>
@@ -148,20 +148,19 @@ export function ProductFilters({ filters, onFilterChange, className }: ProductFi
             {CATEGORIES.map((category) => (
               <Button
                 key={category.id}
-                variant={filters.categories.includes(category.id) ? 'default' : 'outline'}
+                variant={filters.categories.includes(category.id) ? 'beige' : 'outline'}
                 size="sm"
                 onClick={() => handleCategoryToggle(category.id)}
                 className={cn(
-                  'justify-between gap-2 transition-all',
-                  filters.categories.includes(category.id) && 'bg-foreground text-background'
+                  'justify-between gap-2 transition-all'
                 )}
               >
                 <span>{category.name}</span>
                 <Badge
-                  variant="secondary"
+                  variant={filters.categories.includes(category.id) ? 'outline' : 'secondary'}
                   className={cn(
                     'rounded-full',
-                    filters.categories.includes(category.id) && 'bg-background/20 text-background'
+                    filters.categories.includes(category.id) && 'bg-beige-contrast/20 text-beige-contrast border-beige-contrast/40'
                   )}
                 >
                   {category.count}
@@ -203,20 +202,19 @@ export function ProductFilters({ filters, onFilterChange, className }: ProductFi
             {BRANDS.map((brand) => (
               <Button
                 key={brand.id}
-                variant={filters.brands.includes(brand.id) ? 'default' : 'outline'}
+                variant={filters.brands.includes(brand.id) ? 'beige' : 'outline'}
                 size="sm"
                 onClick={() => handleBrandToggle(brand.id)}
                 className={cn(
-                  'w-full justify-between transition-all',
-                  filters.brands.includes(brand.id) && 'bg-foreground text-background'
+                  'w-full justify-between transition-all'
                 )}
               >
                 <span>{brand.name}</span>
                 <Badge
-                  variant="secondary"
+                  variant={filters.brands.includes(brand.id) ? 'outline' : 'secondary'}
                   className={cn(
                     'rounded-full',
-                    filters.brands.includes(brand.id) && 'bg-background/20 text-background'
+                    filters.brands.includes(brand.id) && 'bg-beige-contrast/20 text-beige-contrast border-beige-contrast/40'
                   )}
                 >
                   {brand.count}
@@ -235,12 +233,11 @@ export function ProductFilters({ filters, onFilterChange, className }: ProductFi
             {FEATURES.map((feature) => (
               <Button
                 key={feature.id}
-                variant={filters.features.includes(feature.id) ? 'default' : 'outline'}
+                variant={filters.features.includes(feature.id) ? 'beige' : 'outline'}
                 size="sm"
                 onClick={() => handleFeatureToggle(feature.id)}
                 className={cn(
-                  'w-full justify-start gap-2 transition-all',
-                  filters.features.includes(feature.id) && 'bg-foreground text-background'
+                  'w-full justify-start gap-2 transition-all'
                 )}
               >
                 {feature.id === 'fast-delivery' && filters.features.includes(feature.id) ? (
@@ -249,7 +246,7 @@ export function ProductFilters({ filters, onFilterChange, className }: ProductFi
                   <span
                     className={cn(
                       'h-4 w-4 rounded border-2',
-                      filters.features.includes(feature.id) ? 'border-background' : 'border-border'
+                      filters.features.includes(feature.id) ? 'border-beige-contrast' : 'border-beige-border'
                     )}
                   />
                 )}
@@ -262,4 +259,6 @@ export function ProductFilters({ filters, onFilterChange, className }: ProductFi
     </div>
   );
 }
+
+
 

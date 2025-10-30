@@ -52,6 +52,22 @@ const config = {
   			card: {
   				DEFAULT: 'hsl(var(--card))',
   				foreground: 'hsl(var(--card-foreground))'
+  			},
+  			beige: {
+  				50: 'hsl(var(--beige-50))',
+  				100: 'hsl(var(--beige-100))',
+  				200: 'hsl(var(--beige-200))',
+  				300: 'hsl(var(--beige-300))',
+  				400: 'hsl(var(--beige-400))',
+  				500: 'hsl(var(--beige-500))',
+  				600: 'hsl(var(--beige-600))',
+  				700: 'hsl(var(--beige-700))',
+  				DEFAULT: 'hsl(var(--accent-beige))',
+  				light: 'hsl(var(--accent-beige-light))',
+  				hover: 'hsl(var(--accent-beige-hover))',
+  				border: 'hsl(var(--accent-beige-border))',
+  				subtle: 'hsl(var(--accent-beige-subtle))',
+  				contrast: 'hsl(var(--beige-contrast))'
   			}
   		},
   		borderRadius: {

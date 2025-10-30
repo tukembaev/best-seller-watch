@@ -3,6 +3,7 @@ import { getMessages } from 'next-intl/server';
 import { Inter } from 'next/font/google';
 import { ThemeProvider } from '@/components/theme-provider';
 import { CartProvider } from '@/lib/cart-context';
+import { LocationProvider } from '@/lib/location-context';
 import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
 import { Toaster } from 'sonner';
@@ -35,14 +36,16 @@ export default async function LocaleLayout({
           disableTransitionOnChange
         >
           <NextIntlClientProvider messages={messages}>
-            <CartProvider>
-              <div className="relative flex min-h-screen flex-col">
-                <Header />
-                <main className="flex-1">{children}</main>
-                <Footer />
-              </div>
-              <Toaster position="top-right" richColors />
-            </CartProvider>
+            <LocationProvider>
+              <CartProvider>
+                <div className="relative flex min-h-screen flex-col">
+                  <Header />
+                  <main className="flex-1">{children}</main>
+                  <Footer />
+                </div>
+                <Toaster position="top-right" richColors />
+              </CartProvider>
+            </LocationProvider>
           </NextIntlClientProvider>
         </ThemeProvider>
       </body>

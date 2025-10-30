@@ -121,6 +121,13 @@ export function MobileNavigation({ onClose }: MobileNavigationProps) {
             >
               {t("blog")}
             </MobileNavItem>
+            <MobileNavItem
+              href={`/${locale}/company/old-home-page`}
+              icon={<BookOpen className="h-4 w-4" />}
+              onClick={onClose}
+            >
+              {t("oldHomePage")}
+            </MobileNavItem>
           </div>
         )}
       </div>

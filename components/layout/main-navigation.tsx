@@ -85,6 +85,13 @@ export function MainNavigation() {
               >
                 Read our latest news and articles
               </ListItem>
+              <ListItem 
+                href={`/${locale}/company/old-home-page`}
+                title={t('oldHomePage')}
+                icon={<BookOpen className="h-5 w-5" />}
+              >
+                View the legacy homepage version
+              </ListItem>
             </ul>
           </NavigationMenuContent>
         </NavigationMenuItem>
